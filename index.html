@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="es-AR"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Guía de viaje para Rodrigo desde el Hotel Almería. Caminatas, excursiones de Nordic Travel, Cafayate y micros a Jujuy.">
+  <title>Salta desde el Hotel Almería · Guía para Rodrigo</title>
+  <style>
+:root {
+  color-scheme: light;
+  --ink: #1e2930;
+  --muted: #53626a;
+  --blue: #175abc;
+  --blue-dark: #104587;
+  --paper: #f7f9fc;
+  --white: #fff;
+  --border: #dbe2e9;
+  --radius: .65rem;
+}
+
+* { box-sizing: border-box; }
+html { scroll-padding-top: 4.15rem; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.48 system-ui, -apple-system, 'Segoe UI', sans-serif; }
+.wrap { width: min(57rem, calc(100% - 2rem)); margin-inline: auto; }
+a { color: var(--blue-dark); text-underline-offset: .18em; }
+a:hover, summary:hover { color: var(--blue); }
+a:focus-visible, summary:focus-visible { outline: 3px solid #176acd; outline-offset: 3px; }
+p, h1, h2, h3 { margin: 0; }
+h1, h2, h3 { line-height: 1.2; }
+.skip { position: absolute; z-index: 3; left: .75rem; top: .35rem; padding: .5rem; background: var(--white); transform: translateY(-160%); }
+.skip:focus { transform: translateY(0); }
+
+.header { padding-block: clamp(1.1rem, 3vw, 1.8rem); background: var(--white); border-bottom: 1px solid var(--border); }
+.header h1 { font-size: clamp(1.7rem, 4vw, 2.75rem); font-weight: 760; letter-spacing: -.045em; }
+.personal { color: var(--blue-dark); font-size: .84rem; font-weight: 700; margin-bottom: .38rem; }
+.address { color: var(--muted); margin: .38rem 0; font-size: .9rem; }
+nav { position: sticky; top: 0; z-index: 2; background: var(--white); border-bottom: 1px solid var(--border); }
+.nav-list { display: flex; flex-wrap: wrap; gap: 0 1.1rem; }
+.nav-list a { padding-block: .67rem; font-weight: 700; text-decoration: none; font-size: .9rem; }
+.nav-list a:hover { text-decoration: underline; }
+
+main { padding-bottom: 1.5rem; }
+.section { margin: 1.6rem 0 2.2rem; }
+.section + .section { border-top: 1px solid var(--border); padding-top: 1.45rem; }
+.section h2 { font-size: clamp(1.35rem, 3vw, 1.9rem); letter-spacing: -.025em; margin-bottom: .4rem; }
+.section-intro { color: var(--muted); margin-bottom: .9rem; }
+.meta { color: var(--muted); font-size: .86rem; margin-top: .24rem; }
+.places { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: .65rem; margin-block: .65rem; }
+.place, .detail { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); }
+.place { overflow: visible; }
+.place-row { display: flex; justify-content: space-between; align-items: center; gap: .65rem; padding: .78rem .85rem .35rem; }
+.place h3 { font-size: 1rem; font-weight: 715; }
+.button { color: var(--blue-dark); font-size: .86rem; font-weight: 680; }
+.place-row .button { flex: 0 0 auto; background: var(--blue); color: white; border-radius: .35rem; padding: .48rem .62rem; text-decoration: none; }
+.place-row .button:hover { background: var(--blue-dark); text-decoration: underline; }
+
+details { min-width: 0; }
+summary { cursor: pointer; }
+.walk-details { margin: 0 .85rem .65rem; font-size: .88rem; }
+.walk-details summary { color: var(--muted); padding: .18rem 0; font-size: .84rem; }
+.walk-details[open] summary { border-bottom: 1px solid var(--border); padding-bottom: .55rem; margin-bottom: .55rem; }
+.walk-details ol, .expanded-card ol { margin: .5rem 0; padding-left: 1.2rem; }
+.walk-details li, .expanded-card li { padding-left: .1rem; margin-bottom: .25rem; }
+.note { color: var(--muted); font-size: .9rem; }
+.actions, .links { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem .9rem; margin-top: .55rem; }
+.source-link { font-size: .85rem; }
+.detail { margin: .36rem 0; }
+.detail > summary { padding: .65rem .85rem; font-weight: 680; }
+.detail[open] > summary { border-bottom: 1px solid var(--border); }
+.detail > .places { padding-inline: .7rem; }
+.expanded-card, .detail > .links { padding: .85rem; }
+.expanded-card > p + p { margin-top: .45rem; }
+.schedule, .route-line { font-weight: 660; }
+.section .detail + .section-intro { margin-top: .8rem; }
+
+.table-scroll { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); }
+table { width: 100%; border-collapse: collapse; background: var(--white); }
+th, td { padding: .5rem .68rem; text-align: left; vertical-align: middle; font-size: .9rem; border-bottom: 1px solid var(--border); }
+thead { background: #edf3fb; }
+th { font-weight: 680; }
+tbody tr:last-child > * { border-bottom: 0; }
+.money { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.table-scroll + .meta { margin-bottom: .8rem; }
+.footer { font-size: .9rem; margin-bottom: 1.6rem; }
+.footer > a { display: inline-block; margin-top: .45rem; }
+
+@media (max-width: 650px) {
+  .places { grid-template-columns: minmax(0, 1fr); }
+  .nav-list { gap: 0 .8rem; }
+  .nav-list a { font-size: .83rem; }
+  .place-row { padding-top: .65rem; }
+  .place-row .button { max-width: 44%; white-space: normal; text-align: center; }
+  th, td { padding: .45rem .45rem; font-size: .82rem; }
+}
+@media (max-width: 350px) {
+  .nav-list { gap: 0 .6rem; }
+  .nav-list a { font-size: .79rem; }
+  .place-row, .detail > summary { padding-inline: .6rem; }
+  .walk-details { margin-inline: .6rem; }
+}
+
+</style>
+</head>
+<body><a class="skip" href="#contenido">Ir al contenido</a><header class="header" id="inicio"><div class="wrap"><p class="personal">Guía para Rodrigo</p><h1>Salta desde el Hotel Almería</h1><p class="address">Vicente López 146, Ciudad de Salta</p></div></header><nav aria-label="Secciones de la guía"><div class="wrap nav-list"><a href="#salta-a-pie">Salta a pie</a><a href="#precios">Excursiones</a><a href="#cafayate">Cafayate</a><a href="#jujuy">Jujuy</a></div></nav><main class="wrap" id="contenido"><section id="salta-a-pie" class="section"><h2>Salta a pie</h2><p class="section-intro">Tocá «Ver ruta a pie» para abrir el recorrido desde el hotel en Google Maps.</p><div class="places"><article class="place">
+  <div class="place-row"><div><h3>Plaza 9 de Julio</h3>
+  <p class="meta">8 min · 550 m</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Plaza%209%20de%20Julio%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Mapa desde el hotel a Plaza 9 de Julio" title="Abrir en Google Maps">Ver ruta a pie</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">España y Zuviría</p>
+  <ol class="steps">
+    <li>Desde el hotel, caminá por Vicente López hacia el sur hasta España.</li>
+    <li>Doblá hacia el oeste, en dirección al centro, y seguí hasta Zuviría.</li>
+    <li>Entrá a la plaza desde esa esquina.</li>
+  </ol>
+  <p class="note">En la plaza están la estatua del Cuchi Leguizamón y las fachadas de la Catedral y el Cabildo.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Plaza%209%20de%20Julio%2C%20Salta%2C%20Argentina&amp;destination=-24.788497%2C-65.4053596&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver al hotel desde Plaza 9 de Julio" title="Abrir en Google Maps">Volver al hotel</a><a class="source-link" href="https://saltaciudad.travel/posts/plaza-9-de-julio" target="_blank" rel="noopener noreferrer">Plano de la plaza</a></div></details></article>
+<article class="place">
+  <div class="place-row"><div><h3>Catedral Basílica</h3>
+  <p class="meta">8–10 min</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Catedral%20Bas%C3%ADlica%20de%20Salta%2C%20Espa%C3%B1a%20558%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Mapa desde el hotel a Catedral Basílica" title="Abrir en Google Maps">Ver ruta a pie</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">España 558</p>
+  <ol class="steps">
+    <li>Tomá España hacia el oeste desde Vicente López.</li>
+    <li>Al llegar a Zuviría, seguí por España, bordeando el lado norte de la plaza.</li>
+    <li>La entrada de la Catedral está frente a la plaza, en el 558.</li>
+  </ol>
+  <p class="note">Calculá 15–25 min para entrar y recorrerla.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Catedral%20Bas%C3%ADlica%20de%20Salta%2C%20Espa%C3%B1a%20558%2C%20Salta%2C%20Argentina&amp;destination=-24.788497%2C-65.4053596&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver al hotel desde Catedral Basílica" title="Abrir en Google Maps">Volver al hotel</a><a class="source-link" href="https://saltaciudad.travel/posts/catedral-basilica-de-salta" target="_blank" rel="noopener noreferrer">Información de la Catedral</a></div></details></article>
+<article class="place">
+  <div class="place-row"><div><h3>MAAM</h3>
+  <p class="meta">8–10 min</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Museo%20de%20Arqueolog%C3%ADa%20de%20Alta%20Monta%C3%B1a%2C%20Mitre%2077%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Mapa desde el hotel a MAAM" title="Abrir en Google Maps">Ver ruta a pie</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">Mitre 77</p>
+  <ol class="steps">
+    <li>Seguí por España hasta Mitre, pasando la Catedral.</li>
+    <li>Doblá por Mitre hacia Caseros, junto al lado oeste de la plaza.</li>
+    <li>Buscá la entrada del Museo de Arqueología de Alta Montaña en el 77.</li>
+  </ol>
+  <p class="note"><strong>Mar–dom 11:00–19:00</strong>, último ingreso 18:30. Entrada nacional publicada <strong>$8.000</strong>. Reservá 60–90 min.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Museo%20de%20Arqueolog%C3%ADa%20de%20Alta%20Monta%C3%B1a%2C%20Mitre%2077%2C%20Salta%2C%20Argentina&amp;destination=-24.788497%2C-65.4053596&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver al hotel desde MAAM" title="Abrir en Google Maps">Volver al hotel</a><a class="source-link" href="https://maam.gob.ar/tickets/" target="_blank" rel="noopener noreferrer">Horarios y entradas del MAAM</a></div></details></article>
+<article class="place">
+  <div class="place-row"><div><h3>Cabildo Histórico</h3>
+  <p class="meta">8–11 min</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Museo%20Hist%C3%B3rico%20del%20Norte%2C%20Cabildo%2C%20Caseros%20549%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Mapa desde el hotel a Cabildo Histórico" title="Abrir en Google Maps">Ver ruta a pie</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">Caseros 549</p>
+  <ol class="steps">
+    <li>Seguí por Vicente López hacia el sur hasta Caseros.</li>
+    <li>Tomá Caseros hacia el oeste, pasando por la Basílica San Francisco.</li>
+    <li>Buscá la recova blanca frente al lado sur de la plaza.</li>
+  </ol>
+  <p class="note"><strong>Mar–vie 09:00–17:00 · sáb 14:00–18:00 · dom 10:00–14:00.</strong> Calculá 40–60 min de visita.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Museo%20Hist%C3%B3rico%20del%20Norte%2C%20Cabildo%2C%20Caseros%20549%2C%20Salta%2C%20Argentina&amp;destination=-24.788497%2C-65.4053596&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver al hotel desde Cabildo Histórico" title="Abrir en Google Maps">Volver al hotel</a><a class="source-link" href="https://museodelnorte.cultura.gob.ar/menuitem/visita/" target="_blank" rel="noopener noreferrer">Horarios del Museo Histórico del Norte</a></div></details></article>
+<article class="place">
+  <div class="place-row"><div><h3>Basílica San Francisco</h3>
+  <p class="meta">5–7 min</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Bas%C3%ADlica%20y%20Convento%20de%20San%20Francisco%2C%20C%C3%B3rdoba%2033%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Mapa desde el hotel a Basílica San Francisco" title="Abrir en Google Maps">Ver ruta a pie</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">Córdoba y Caseros</p>
+  <ol class="steps">
+    <li>Por Vicente López, caminá hacia Caseros.</li>
+    <li>Doblá hacia el oeste por Caseros, en dirección a la plaza.</li>
+    <li>Buscá la torre y la fachada rojo terracota en la esquina de Córdoba.</li>
+  </ol>
+  <p class="note">Podés demorar 15–25 min si entrás a la iglesia.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Bas%C3%ADlica%20y%20Convento%20de%20San%20Francisco%2C%20C%C3%B3rdoba%2033%2C%20Salta%2C%20Argentina&amp;destination=-24.788497%2C-65.4053596&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver al hotel desde Basílica San Francisco" title="Abrir en Google Maps">Volver al hotel</a><a class="source-link" href="https://www.argentina.gob.ar/node/401455" target="_blank" rel="noopener noreferrer">Información de la Basílica</a></div></details></article>
+<article class="place">
+  <div class="place-row"><div><h3>Museo Güemes</h3>
+  <p class="meta">10–13 min</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Museo%20G%C3%BCemes%2C%20Espa%C3%B1a%20730%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Mapa desde el hotel a Museo Güemes" title="Abrir en Google Maps">Ver ruta a pie</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">España 730</p>
+  <ol class="steps">
+    <li>Seguí por España hacia el oeste hasta la Catedral.</li>
+    <li>Cruzá Mitre y continuá por la misma calle hasta el 730.</li>
+  </ol>
+  <p class="note"><strong>Mar–dom 11:00–19:00</strong>, sujeto a su agenda. Calculá 60–75 min para el recorrido.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Museo%20G%C3%BCemes%2C%20Espa%C3%B1a%20730%2C%20Salta%2C%20Argentina&amp;destination=-24.788497%2C-65.4053596&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver al hotel desde Museo Güemes" title="Abrir en Google Maps">Volver al hotel</a><a class="source-link" href="https://www.museoguemes.gob.ar/contacto.html" target="_blank" rel="noopener noreferrer">Agenda del Museo Güemes</a></div></details></article>
+</div><details class="detail"><summary>Más lugares del centro</summary><div class="places"><article class="place">
+  <div class="place-row"><div><h3>Museo Casa de Uriburu</h3>
+  <p class="meta">5–8 min</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Museo%20Presidente%20Jos%C3%A9%20Evaristo%20Uriburu%2C%20Caseros%20417%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Mapa desde el hotel a Museo Casa de Uriburu" title="Abrir en Google Maps">Ver ruta a pie</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">Caseros 417</p>
+  <ol class="steps">
+    <li>Tomá Vicente López hacia Caseros.</li>
+    <li>Caminá hacia el oeste por Caseros hasta el 417, a pasos de San Francisco.</li>
+  </ol>
+  <p class="note"><strong>Mar–vie 09:00–17:00 · sáb 14:00–18:00 · dom 10:00–14:00.</strong> Calculá 30–45 min.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Museo%20Presidente%20Jos%C3%A9%20Evaristo%20Uriburu%2C%20Caseros%20417%2C%20Salta%2C%20Argentina&amp;destination=-24.788497%2C-65.4053596&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver al hotel desde Museo Casa de Uriburu" title="Abrir en Google Maps">Volver al hotel</a><a class="source-link" href="https://museodelnorte.cultura.gob.ar/info/visita/" target="_blank" rel="noopener noreferrer">Horarios de Casa de Uriburu</a></div></details></article>
+<article class="place">
+  <div class="place-row"><div><h3>MAC y Teatro Provincial</h3>
+  <p class="meta">7–9 min</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Museo%20de%20Arte%20Contempor%C3%A1neo%20de%20Salta%2C%20Zuvir%C3%ADa%2090%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Mapa desde el hotel a MAC y Teatro Provincial" title="Abrir en Google Maps">Ver ruta a pie</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">Zuviría 90 y 70</p>
+  <ol class="steps">
+    <li>Tomá España hacia el oeste hasta Zuviría.</li>
+    <li>El Museo de Arte Contemporáneo está en esa esquina.</li>
+    <li>Para ver el Teatro Provincial, seguí por Zuviría hacia Caseros hasta el 70.</li>
+  </ol>
+  <p class="note">Podés sumar 30–60 min para el museo según la muestra.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Museo%20de%20Arte%20Contempor%C3%A1neo%20de%20Salta%2C%20Zuvir%C3%ADa%2090%2C%20Salta%2C%20Argentina&amp;destination=-24.788497%2C-65.4053596&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver al hotel desde MAC y Teatro Provincial" title="Abrir en Google Maps">Volver al hotel</a><a class="source-link" href="https://saltaciudad.travel/posts/museo-de-arte-contemporaneo" target="_blank" rel="noopener noreferrer">Horarios del MAC</a></div></details></article>
+<article class="place">
+  <div class="place-row"><div><h3>Peatonal Florida y Explora Salta</h3>
+  <p class="meta">10–13 min</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Complejo%20Explora%20Salta%2C%20Florida%2020%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Mapa desde el hotel a Peatonal Florida y Explora Salta" title="Abrir en Google Maps">Ver ruta a pie</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">Florida 20 · Museo de la Ciudad en Florida 97</p>
+  <ol class="steps">
+    <li>Llegá a Caseros y bordeá el lado sur de la Plaza 9 de Julio hacia el oeste.</li>
+    <li>Doblá hacia el sur por la peatonal Florida. Explora Salta está en el 20.</li>
+    <li>Para sumar el Museo de la Ciudad, seguí por Florida hasta el 97.</li>
+  </ol>
+  <p class="note">Explora Salta abre <strong>mar–dom y feriados de 10:00 a 20:00</strong>. Calculá 45–60 min.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Complejo%20Explora%20Salta%2C%20Florida%2020%2C%20Salta%2C%20Argentina&amp;destination=-24.788497%2C-65.4053596&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver al hotel desde Peatonal Florida y Explora Salta" title="Abrir en Google Maps">Volver al hotel</a><a class="source-link" href="https://culturasalta.gov.ar/organismos_cultura/complejo-explora-salta/" target="_blank" rel="noopener noreferrer">Información de Explora Salta</a></div></details></article>
+<article class="place">
+  <div class="place-row"><div><h3>Mercado San Miguel · anexo</h3>
+  <p class="meta">13–17 min</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Ituzaing%C3%B3%20134%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Mapa desde el hotel a Mercado San Miguel · anexo" title="Abrir en Google Maps">Ver ruta a pie</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">Ituzaingó 134</p>
+  <ol class="steps">
+    <li>Tomá Caseros hacia el oeste y pasá la plaza.</li>
+    <li>Al llegar a Ituzaingó, doblá hacia el sur hasta el 134.</li>
+  </ol>
+  <p class="note">El anexo concentra puestos de productos regionales mientras se remodela la sede histórica.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Ituzaing%C3%B3%20134%2C%20Salta%2C%20Argentina&amp;destination=-24.788497%2C-65.4053596&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver al hotel desde Mercado San Miguel · anexo" title="Abrir en Google Maps">Volver al hotel</a><a class="source-link" href="https://prensa.municipalidadsalta.gob.ar/el-mercado-san-miguel-abrio-oficialmente-su-anexo-en-ituzaingo-134/" target="_blank" rel="noopener noreferrer">Ubicación del anexo municipal</a></div></details></article>
+<article class="place">
+  <div class="place-row"><div><h3>Museo de Bellas Artes Lola Mora</h3>
+  <p class="meta">16–19 min</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Museo%20de%20Bellas%20Artes%20Lola%20Mora%2C%20Avenida%20Belgrano%20992%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Mapa desde el hotel a Museo de Bellas Artes Lola Mora" title="Abrir en Google Maps">Ver ruta a pie</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">Av. Belgrano 992</p>
+  <ol class="steps">
+    <li>Por Vicente López, caminá hacia el norte hasta Av. Belgrano.</li>
+    <li>Tomá Belgrano hacia el oeste y seguí hasta el 992.</li>
+  </ol>
+  <p class="note">Calculá 45–60 min de visita.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Museo%20de%20Bellas%20Artes%20Lola%20Mora%2C%20Avenida%20Belgrano%20992%2C%20Salta%2C%20Argentina&amp;destination=-24.788497%2C-65.4053596&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver al hotel desde Museo de Bellas Artes Lola Mora" title="Abrir en Google Maps">Volver al hotel</a><a class="source-link" href="https://culturasalta.gov.ar/organismos_cultura/museo-de-bellas-artes-lola-mora/" target="_blank" rel="noopener noreferrer">Agenda de Bellas Artes</a></div></details></article>
+    </div></details><details class="detail" id="cerro"><summary>Cerro, parques y peñas</summary><div class="places"><article class="place">
+  <div class="place-row"><div><h3>Convento San Bernardo</h3>
+  <p class="meta">5–7 min</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Convento%20San%20Bernardo%2C%20Caseros%20y%20Santa%20Fe%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Mapa desde el hotel a Convento San Bernardo" title="Abrir en Google Maps">Ver ruta a pie</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">Caseros, entre Santa Fe y Lavalle</p>
+  <ol class="steps">
+    <li>Bajá por Vicente López hasta Caseros.</li>
+    <li>Tomá Caseros hacia el este, en dirección al cerro.</li>
+    <li>Buscá el portal de madera del convento.</li>
+  </ol>
+  <p class="note">Buena parada para ver la fachada y sacar fotos.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Convento%20San%20Bernardo%2C%20Caseros%20y%20Santa%20Fe%2C%20Salta%2C%20Argentina&amp;destination=-24.788497%2C-65.4053596&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver al hotel desde Convento San Bernardo" title="Abrir en Google Maps">Volver al hotel</a><a class="source-link" href="https://prensa.municipalidadsalta.gob.ar/el-convento-san-bernardo-recupero-el-brillo-de-su-fachada-historica/" target="_blank" rel="noopener noreferrer">Información del Convento</a></div></details></article>
+<article class="place">
+  <div class="place-row"><div><h3>Paseo Güemes y Monumento</h3>
+  <p class="meta">10–13 min</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Monumento%20al%20General%20Mart%C3%ADn%20Miguel%20de%20G%C3%BCemes%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Mapa desde el hotel a Paseo Güemes y Monumento" title="Abrir en Google Maps">Ver ruta a pie</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">Final de Paseo Güemes, junto a Av. Uruguay</p>
+  <ol class="steps">
+    <li>Tomá Vicente López hasta Av. Belgrano.</li>
+    <li>Caminá hacia el este, pasá Juramento y seguí por el corredor hasta Paseo Güemes.</li>
+    <li>Continuá hasta el monumento, a los pies del cerro.</li>
+  </ol>
+  <p class="note">Desde acá podés seguir a las escalinatas del Cerro San Bernardo.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Monumento%20al%20General%20Mart%C3%ADn%20Miguel%20de%20G%C3%BCemes%2C%20Salta%2C%20Argentina&amp;destination=-24.788497%2C-65.4053596&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver al hotel desde Paseo Güemes y Monumento" title="Abrir en Google Maps">Volver al hotel</a><a class="source-link" href="https://saltaciudad.travel/posts/monumento-a-martin-miguel-de-guemes" target="_blank" rel="noopener noreferrer">Información del Monumento</a></div></details></article>
+<article class="place">
+  <div class="place-row"><div><h3>Cerro San Bernardo por escalinatas</h3>
+  <p class="meta">45–60 min hasta la cima</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Entrada%20Escalinata%20Peatonal%20Cerro%20San%20Bernardo%2C%20Salta%2C%20Argentina&amp;travelmode=walking&amp;destination_place_id=ChIJyZQxspDDG5QRQOaYJnbw4kc" target="_top" rel="noopener noreferrer" aria-label="Mapa hasta las escalinatas a Cerro San Bernardo por escalinatas" title="Abrir en Google Maps">Ruta a las escalinatas</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">Ingreso peatonal detrás del Monumento a Güemes</p>
+  <ol class="steps">
+    <li>Llegá al Monumento a Güemes por Av. Belgrano y Paseo Güemes.</li>
+    <li>Rodeá el monumento y buscá el acceso señalizado de las escalinatas.</li>
+    <li>Calculá 35–45 min de subida desde el acceso. Podés bajar por el mismo sendero o en teleférico.</li>
+  </ol>
+  <p class="note">Son unos 1.070 escalones. El horario municipal informado para el acceso es <strong>07:00–20:00</strong>.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Entrada%20Escalinata%20Peatonal%20Cerro%20San%20Bernardo%2C%20Salta%2C%20Argentina&amp;destination=-24.788497%2C-65.4053596&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver desde el acceso desde Cerro San Bernardo por escalinatas" title="Abrir en Google Maps">Volver desde el acceso</a><a class="source-link" href="https://municipalidadsalta.gob.ar/espacios-al-aire-libre/" target="_blank" rel="noopener noreferrer">Horario del acceso peatonal</a></div></details></article>
+<article class="place">
+  <div class="place-row"><div><h3>Parque San Martín</h3>
+  <p class="meta">12–16 min</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Parque%20San%20Mart%C3%ADn%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Mapa desde el hotel a Parque San Martín" title="Abrir en Google Maps">Ver ruta a pie</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">Av. San Martín, desde Santa Fe</p>
+  <ol class="steps">
+    <li>Bajá por Vicente López hasta Caseros. Doblá hacia el este hasta Santa Fe.</li>
+    <li>Continuá hasta Av. San Martín. El parque se extiende hacia el este.</li>
+    <li>Bordeá el lago o seguí en dirección a la base del teleférico.</li>
+  </ol>
+  <p class="note">Calculá 25–40 min para el parque y el lago.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Parque%20San%20Mart%C3%ADn%2C%20Salta%2C%20Argentina&amp;destination=-24.788497%2C-65.4053596&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver al hotel desde Parque San Martín" title="Abrir en Google Maps">Volver al hotel</a><a class="source-link" href="https://saltaciudad.travel/posts/parque-san-martin" target="_blank" rel="noopener noreferrer">Información del parque</a></div></details></article>
+<article class="place">
+  <div class="place-row"><div><h3>Teleférico San Bernardo</h3>
+  <p class="meta">A pie 14–18 min · teleférico ≈10 min</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Telef%C3%A9rico%20San%20Bernardo%20Estaci%C3%B3n%20Base%2C%20Parque%20San%20Mart%C3%ADn%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Mapa hasta la base a Teleférico San Bernardo" title="Abrir en Google Maps">Ruta hasta la base</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">Base en Parque San Martín · Av. San Martín y H. Yrigoyen</p>
+  <ol class="steps">
+    <li>Caminá por Vicente López hasta Caseros. Tomá Caseros hacia el este hasta Santa Fe y seguí al sur hasta Av. San Martín.</li>
+    <li>Seguí por el parque hacia Av. Hipólito Yrigoyen y buscá la estación de abajo.</li>
+    <li>En la cima, recorré el mirador. Desde ahí también sale el teleférico a Ala Delta.</li>
+  </ol>
+  <p class="note">Turismo publica <strong>09:00–19:00</strong> todos los días. Calculá 1–2 h entre viajes, espera y paseo.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Telef%C3%A9rico%20San%20Bernardo%20Estaci%C3%B3n%20Base%2C%20Parque%20San%20Mart%C3%ADn%2C%20Salta%2C%20Argentina&amp;destination=-24.788497%2C-65.4053596&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver desde la base desde Teleférico San Bernardo" title="Abrir en Google Maps">Volver desde la base</a><a class="source-link" href="https://www.telefericosanbernardo.com/" target="_blank" rel="noopener noreferrer">Horarios y pasajes del teleférico</a></div></details></article>
+<article class="place">
+  <div class="place-row"><div><h3>Plaza Güemes y Legislatura</h3>
+  <p class="meta">12–16 min</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Plaza%20G%C3%BCemes%2C%20Mitre%20y%20Leguizam%C3%B3n%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Mapa desde el hotel a Plaza Güemes y Legislatura" title="Abrir en Google Maps">Ver ruta a pie</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">Mitre y Leguizamón</p>
+  <ol class="steps">
+    <li>Subí por Vicente López hasta Av. Belgrano.</li>
+    <li>Caminá hacia el oeste hasta Mitre y doblá hacia el norte.</li>
+    <li>Al llegar a Leguizamón, buscá la plaza y el Palacio Legislativo.</li>
+  </ol>
+  <p class="note">Podés seguir desde acá a las peñas de Balcarce.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Plaza%20G%C3%BCemes%2C%20Mitre%20y%20Leguizam%C3%B3n%2C%20Salta%2C%20Argentina&amp;destination=-24.788497%2C-65.4053596&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver al hotel desde Plaza Güemes y Legislatura" title="Abrir en Google Maps">Volver al hotel</a><a class="source-link" href="https://saltaciudad.travel/posts/plaza-guemes" target="_blank" rel="noopener noreferrer">Información de Plaza Güemes</a></div></details></article>
+<article class="place">
+  <div class="place-row"><div><h3>Paseo Balcarce y Estación de Trenes</h3>
+  <p class="meta">19–24 min</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Balcarce%20y%20Ameghino%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Mapa desde el hotel a Paseo Balcarce y Estación de Trenes" title="Abrir en Google Maps">Ver ruta a pie</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">Balcarce, entre Alsina y Ameghino</p>
+  <ol class="steps">
+    <li>Tomá Av. Belgrano hacia el oeste hasta Balcarce.</li>
+    <li>Doblá hacia el norte y seguí hasta Alsina y Ameghino.</li>
+    <li>Las peñas y restaurantes están en ese tramo. La estación de trenes queda al final.</li>
+  </ol>
+  <p class="note">Para una noche de folclore, elegí la peña y consultá su horario de show.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Balcarce%20y%20Ameghino%2C%20Salta%2C%20Argentina&amp;destination=-24.788497%2C-65.4053596&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver al hotel desde Paseo Balcarce y Estación de Trenes" title="Abrir en Google Maps">Volver al hotel</a><a class="source-link" href="https://saltaciudad.travel/posts/paseo-balcarce" target="_blank" rel="noopener noreferrer">Peñas de Paseo Balcarce</a></div></details></article>
+<article class="place">
+  <div class="place-row"><div><h3>Monumento 20 de Febrero</h3>
+  <p class="meta">25–33 min</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Monumento%2020%20de%20Febrero%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Mapa desde el hotel a Monumento 20 de Febrero" title="Abrir en Google Maps">Ver ruta a pie</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">Parque de la Batalla de Salta · acceso por 25 de Mayo</p>
+  <ol class="steps">
+    <li>Por Av. Belgrano, caminá hacia el oeste hasta 25 de Mayo.</li>
+    <li>Tomá 25 de Mayo hacia el norte. Cruzá Av. Entre Ríos y continuá hasta el parque del monumento.</li>
+  </ol>
+  <p class="note">Podés combinarlo con una pasada por el Paseo Balcarce.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Monumento%2020%20de%20Febrero%2C%20Salta%2C%20Argentina&amp;destination=-24.788497%2C-65.4053596&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver al hotel desde Monumento 20 de Febrero" title="Abrir en Google Maps">Volver al hotel</a></div></details></article>
+<article class="place">
+  <div class="place-row"><div><h3>Mercado Artesanal de Salta</h3>
+  <p class="meta">40–50 min · opción en colectivo</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Mercado%20Artesanal%20de%20Salta%2C%20San%20Mart%C3%ADn%202555%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Mapa desde el hotel a Mercado Artesanal de Salta" title="Abrir en Google Maps">Ver ruta a pie</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">Av. San Martín 2555</p>
+  <ol class="steps">
+    <li>Bajá por Vicente López hasta Caseros. Tomá Caseros hacia el este hasta Santa Fe y seguí por Santa Fe al sur hasta Av. San Martín.</li>
+    <li>Tomá San Martín hacia el oeste y seguí hasta el 2555.</li>
+    <li>Para ir en colectivo, consultá el corredor 5C de SAETA y la parada más conveniente.</li>
+  </ol>
+  <p class="note">Es el mercado del City Tour, con artesanías de distintos puntos de la provincia.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Mercado%20Artesanal%20de%20Salta%2C%20San%20Mart%C3%ADn%202555%2C%20Salta%2C%20Argentina&amp;destination=-24.788497%2C-65.4053596&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver al hotel desde Mercado Artesanal de Salta" title="Abrir en Google Maps">Volver al hotel</a><a class="source-link" href="https://www.saetasalta.com.ar/corredores_u.asp?q=5&amp;sec=C&amp;t=u" target="_blank" rel="noopener noreferrer">Paradas y horarios del 5C</a><a class="source-link" href="https://culturasalta.gov.ar/organismos_cultura/mercado-artesanal-de-salta/" target="_blank" rel="noopener noreferrer">Información del mercado</a></div></details></article>
+    </div></details><details class="detail"><summary>Dos circuitos para combinar paradas</summary><div class="places"><article class="expanded-card">
+    <h3>Una mañana en el centro</h3>
+    <p class="route-line">Hotel → San Francisco → Cabildo → Plaza 9 de Julio → Museo Güemes.</p>
+    <p>Calculá 2–3 h si entrás a un museo y parás en la plaza. Podés sumar el MAAM, frente a la plaza.</p>
+    <div class="actions"><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Museo%20G%C3%BCemes%2C%20Espa%C3%B1a%20730%2C%20Salta%2C%20Argentina&amp;travelmode=walking&amp;waypoints=Bas%C3%ADlica%20y%20Convento%20de%20San%20Francisco%2C%20C%C3%B3rdoba%2033%2C%20Salta%2C%20Argentina%7CMuseo%20Hist%C3%B3rico%20del%20Norte%2C%20Cabildo%2C%20Caseros%20549%2C%20Salta%2C%20Argentina%7CPlaza%209%20de%20Julio%2C%20Salta%2C%20Argentina" target="_top" rel="noopener noreferrer" title="Abrir en Google Maps">Abrir circuito a pie</a><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Museo%20G%C3%BCemes%2C%20Espa%C3%B1a%20730%2C%20Salta%2C%20Argentina&amp;destination=-24.788497%2C-65.4053596&amp;travelmode=walking" target="_top" rel="noopener noreferrer" title="Abrir en Google Maps">Volver desde Museo Güemes</a></div>
+  </article>
+  <article class="expanded-card">
+    <h3>Una tarde en el cerro</h3>
+    <p class="route-line">Hotel → Convento San Bernardo → base del teleférico o escalinatas.</p>
+    <p>Calculá 2–3 h con la subida, la visita al mirador y la vuelta.</p>
+    <div class="actions"><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Telef%C3%A9rico%20San%20Bernardo%20Estaci%C3%B3n%20Base%2C%20Parque%20San%20Mart%C3%ADn%2C%20Salta%2C%20Argentina&amp;travelmode=walking&amp;waypoints=Convento%20San%20Bernardo%2C%20Caseros%20y%20Santa%20Fe%2C%20Salta%2C%20Argentina" target="_top" rel="noopener noreferrer" title="Abrir en Google Maps">Circuito por el teleférico</a><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Entrada%20Escalinata%20Peatonal%20Cerro%20San%20Bernardo%2C%20Salta%2C%20Argentina&amp;travelmode=walking&amp;waypoints=Convento%20San%20Bernardo%2C%20Caseros%20y%20Santa%20Fe%2C%20Salta%2C%20Argentina%7CMonumento%20al%20General%20Mart%C3%ADn%20Miguel%20de%20G%C3%BCemes%2C%20Salta%2C%20Argentina&amp;destination_place_id=ChIJyZQxspDDG5QRQOaYJnbw4kc" target="_top" rel="noopener noreferrer" title="Abrir en Google Maps">Circuito por las escalinatas</a></div>
+  </article>
+</div></details></section><section id="precios" class="section"><h2>Excursiones de Nordic Travel</h2><p class="section-intro">Salidas desde Salta · importes en pesos argentinos por persona.</p><div class="table-scroll">
+<table aria-label="Cotización recibida y precios de Nordic Travel">
+  <thead><tr><th scope="col">Excursión</th><th scope="col">Cotización recibida</th><th scope="col">Web de Nordic</th></tr></thead>
+  <tbody>
+  <tr><th scope="row">City Tour Salta y San Lorenzo</th><td class="money">$27.000</td><td><a class="money" href="https://nordic-travel.com.ar/es/producto/city-tour-salta-y-san-lorenzo/" target="_blank" rel="noopener noreferrer" aria-label="City Tour Salta y San Lorenzo en Nordic Travel, desde $37.000">Desde $37.000</a></td></tr>
+  <tr><th scope="row">Cafayate y Ruta del Vino</th><td class="money">$39.300</td><td><a class="money" href="https://nordic-travel.com.ar/es/producto/cafayate-valles-calchaquies/" target="_blank" rel="noopener noreferrer" aria-label="Cafayate y Ruta del Vino en Nordic Travel, desde $52.300">Desde $52.300</a></td></tr>
+  <tr><th scope="row">Cachi y Parque Nacional Los Cardones</th><td class="money">$40.800</td><td><a class="money" href="https://nordic-travel.com.ar/es/producto/cachi-valles-calchaquies/" target="_blank" rel="noopener noreferrer" aria-label="Cachi y Parque Nacional Los Cardones en Nordic Travel, desde $54.300">Desde $54.300</a></td></tr>
+  <tr><th scope="row">Quebrada de Humahuaca</th><td class="money">$50.900</td><td><a class="money" href="https://nordic-travel.com.ar/es/producto/quebrada-de-humahuaca/" target="_blank" rel="noopener noreferrer" aria-label="Quebrada de Humahuaca en Nordic Travel, desde $67.700">Desde $67.700</a></td></tr>
+  <tr><th scope="row">Humahuaca + Hornocal</th><td class="money">$94.600</td><td><a class="money" href="https://nordic-travel.com.ar/es/producto/quebrada-de-humahuaca-y-serranias-de-hornocal-cerro-de-los-14-colores/" target="_blank" rel="noopener noreferrer" aria-label="Humahuaca + Hornocal en Nordic Travel, desde $125.000">Desde $125.000</a></td></tr>
+  <tr><th scope="row">Salinas Grandes y Purmamarca</th><td class="money">$56.700</td><td><a class="money" href="https://nordic-travel.com.ar/es/producto/salinas-grandes-y-purmamarca/" target="_blank" rel="noopener noreferrer" aria-label="Salinas Grandes y Purmamarca en Nordic Travel, desde $75.600">Desde $75.600</a></td></tr>
+  </tbody>
+</table>
+</div>
+    <p class="meta">Precios web consultados el 17/12/2026.</p><details class="detail" id="tour-city"><summary>City Tour Salta y San Lorenzo · 4 h</summary><article class="expanded-card">
+  <p class="mode clay">Excursión con Nordic Travel</p>
+  <p class="schedule">09:30 o 15:00 · unas 4 h</p>
+  <p class="route-line">Plaza 9 de Julio → San Francisco y Convento → Cerro San Bernardo → monumentos a Güemes y 20 de Febrero → Villa y Quebrada de San Lorenzo → Mercado Artesanal.</p>
+  <p>Desde el vehículo se ven la Catedral, el MAAM, el Cabildo y la escultura del Cuchi Leguizamón. La subida al cerro se hace por el camino de autos. Hay paradas para caminar, mirar y sacar fotos.</p>
+  <p class="note">Los turnos de 09:30 o 15:00 figuran en la propuesta recibida. Nordic asigna el turno según disponibilidad y cantidad de pasajeros, y lo confirma la víspera. Si dura 4 h, la vuelta sería cerca de 13:30 o 19:00.</p>
+  <div class="actions"><a class="button" href="https://nordic-travel.com.ar/es/producto/city-tour-salta-y-san-lorenzo/" target="_blank" rel="noopener noreferrer" aria-label="Ficha y precio de Nordic para City Tour Salta y San Lorenzo">Ficha y precio de Nordic</a><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Quebrada%20de%20San%20Lorenzo%2C%20Salta%2C%20Argentina&amp;travelmode=driving&amp;waypoints=Cerro%20San%20Bernardo%2C%20Salta%2C%20Argentina%7CMonumento%2020%20de%20Febrero%2C%20Salta%2C%20Argentina" target="_top" rel="noopener noreferrer" aria-label="Trazado orientativo de City Tour Salta y San Lorenzo" title="Abrir en Google Maps">Trazado orientativo</a></div>
+</article>
+  </details><details class="detail" id="tour-cafayate"><summary>Cafayate y Ruta del Vino</summary><article class="expanded-card">
+  <p class="mode clay">Excursión con Nordic Travel</p>
+  <p class="schedule">Búsqueda 06:30–07:15 · regreso web 18:00–18:30</p>
+  <p class="route-line">Salta → Valle de Lerma por RN 68 → Quebrada de las Conchas → Cafayate → regreso a Salta.</p>
+  <p>Pasás por Cerrillos, La Merced, El Carril, Coronel Moldes y La Viña. La propuesta prevé entre 6 y 8 paradas de paisaje, entre ellas la Garganta del Diablo, el Anfiteatro, la Yesera, las Ventanas y los Castillos. Incluye una bodega con entrada y degustación, y unas 2 h libres para almorzar en Cafayate. El almuerzo se paga aparte.</p>
+  <p class="note">La bodega la elige el guía. Puede ser Tierra Colorada, Domingo Hermanos, Quara, El Tránsito o Nanni. La propuesta recibida indica regreso entre 19:00 y 19:30. Confirmá el horario de tu salida.</p>
+  <div class="actions"><a class="button" href="https://nordic-travel.com.ar/es/producto/cafayate-valles-calchaquies/" target="_blank" rel="noopener noreferrer" aria-label="Ficha y precio de Nordic para Cafayate y Ruta del Vino">Ficha y precio de Nordic</a><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Plaza%2020%20de%20Febrero%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;travelmode=driving&amp;waypoints=Garganta%20del%20Diablo%2C%20Ruta%2068%2C%20Cafayate%2C%20Salta%2C%20Argentina%7CEl%20Anfiteatro%2C%20Ruta%2068%2C%20Cafayate%2C%20Salta%2C%20Argentina" target="_top" rel="noopener noreferrer" aria-label="Trazado orientativo de Cafayate y Ruta del Vino" title="Abrir en Google Maps">Trazado orientativo</a></div>
+</article>
+    </details><details class="detail" id="tour-cachi"><summary>Cachi y Los Cardones</summary><article class="expanded-card">
+  <p class="mode clay">Excursión con Nordic Travel</p>
+  <p class="schedule">Búsqueda 06:30–07:15 · regreso web 18:00–18:30</p>
+  <p class="route-line">Salta → Valle de Lerma → Quebrada de Escoipe → Cuesta del Obispo → Piedra del Molino → Recta del Tin Tin → Cachi → Salta.</p>
+  <p>El recorrido pasa por El Carril y El Maray, bordea el Valle Encantado y atraviesa el Parque Nacional Los Cardones. La propuesta incluye unas 2 h libres en Cachi para almorzar y caminar por la plaza y la iglesia.</p>
+  <p class="note">La propuesta recibida indica regreso entre 18:30 y 19:00. La web de Nordic informa un punto máximo de 3.457 m en Piedra del Molino. Comidas y entradas a museos se pagan aparte.</p>
+  <div class="actions"><a class="button" href="https://nordic-travel.com.ar/es/producto/cachi-valles-calchaquies/" target="_blank" rel="noopener noreferrer" aria-label="Ficha y precio de Nordic para Cachi y Parque Nacional Los Cardones">Ficha y precio de Nordic</a><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Plaza%209%20de%20Julio%2C%20Cachi%2C%20Salta%2C%20Argentina&amp;travelmode=driving&amp;waypoints=Piedra%20del%20Molino%2C%20Salta%2C%20Argentina%7CRecta%20del%20Tin%20Tin%2C%20Salta%2C%20Argentina" target="_top" rel="noopener noreferrer" aria-label="Trazado orientativo de Cachi y Parque Nacional Los Cardones" title="Abrir en Google Maps">Trazado orientativo</a></div>
+</article>
+  </details><details class="detail" id="tour-humahuaca"><summary>Quebrada de Humahuaca</summary><article class="expanded-card">
+  <p class="mode clay">Excursión con Nordic Travel</p>
+  <p class="schedule">Búsqueda 06:30–07:15 · regreso web 20:00–21:00</p>
+  <p class="route-line">Salta → San Salvador de Jujuy → Volcán y Tumbaya → Purmamarca → Maimará → Tilcara → Humahuaca → Salta.</p>
+  <p>Vas a ver el Cerro de los Siete Colores y la Paleta del Pintor. En Humahuaca hay unas 2 h libres para almorzar y pasear según la propuesta. Las visitas con entrada se consultan aparte.</p>
+  <p class="note">La propuesta recibida indica regreso entre 20:00 y 20:30. Elegí esta salida si querés dedicarle tiempo al pueblo de Humahuaca.</p>
+  <div class="actions"><a class="button" href="https://nordic-travel.com.ar/es/producto/quebrada-de-humahuaca/" target="_blank" rel="noopener noreferrer" aria-label="Ficha y precio de Nordic para Quebrada de Humahuaca">Ficha y precio de Nordic</a><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Monumento%20a%20los%20H%C3%A9roes%20de%20la%20Independencia%2C%20Humahuaca%2C%20Jujuy%2C%20Argentina&amp;travelmode=driving&amp;waypoints=Plaza%209%20de%20Julio%2C%20Purmamarca%2C%20Jujuy%2C%20Argentina%7CTilcara%2C%20Jujuy%2C%20Argentina" target="_top" rel="noopener noreferrer" aria-label="Trazado orientativo de Quebrada de Humahuaca" title="Abrir en Google Maps">Trazado orientativo</a></div>
+</article>
+    </details><details class="detail" id="tour-hornocal"><summary>Humahuaca + Hornocal</summary><article class="expanded-card">
+  <p class="mode clay">Excursión con Nordic Travel</p>
+  <p class="schedule">Búsqueda 06:30–07:15 · regreso web 20:00–21:00</p>
+  <p class="route-line">Salta → Purmamarca → Quebrada de Humahuaca → mirador del Hornocal → Salta.</p>
+  <p>La ida y vuelta al Cerro de los Catorce Colores ocupa unas 2 h y usa casi todo el tiempo libre en Humahuaca. Llevá vianda. La ficha de Nordic informa 4.350 m en el recorrido.</p>
+  <p class="note">Ambos precios son por el tour completo. La reserva en la web indica mínimo de 2 personas para contratar y salida al completarse 4 en el vehículo. Si viajás solo, consultá por un grupo que ya esté armado.</p>
+  <div class="actions"><a class="button" href="https://nordic-travel.com.ar/es/producto/quebrada-de-humahuaca-y-serranias-de-hornocal-cerro-de-los-14-colores/" target="_blank" rel="noopener noreferrer" aria-label="Ficha y precio de Nordic para Humahuaca + Hornocal">Ficha y precio de Nordic</a><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Mirador%20Serran%C3%ADa%20de%20Hornocal%2C%20Humahuaca%2C%20Jujuy%2C%20Argentina&amp;travelmode=driving&amp;waypoints=Plaza%209%20de%20Julio%2C%20Purmamarca%2C%20Jujuy%2C%20Argentina%7CHumahuaca%2C%20Jujuy%2C%20Argentina" target="_top" rel="noopener noreferrer" aria-label="Trazado orientativo de Humahuaca + Hornocal" title="Abrir en Google Maps">Trazado orientativo</a></div>
+</article>
+    </details><details class="detail" id="tour-salinas"><summary>Salinas Grandes y Purmamarca</summary><article class="expanded-card">
+  <p class="mode clay">Excursión con Nordic Travel</p>
+  <p class="schedule">Búsqueda 06:30–07:15 · regreso web 19:00–19:30</p>
+  <p class="route-line">Salta → San Salvador de Jujuy → Volcán → Purmamarca → Cuesta de Lipán → Salinas Grandes → Purmamarca → Salta.</p>
+  <p>La propuesta prevé 40–60 min de tiempo libre en las Salinas y unas 2 h para almorzar y pasear por Purmamarca. El punto más alto de la ruta llega a 4.170 m.</p>
+  <p class="note">Comidas y canon de la comunidad local en Salinas se pagan aparte. Consultá el importe del canon al reservar.</p>
+  <div class="actions"><a class="button" href="https://nordic-travel.com.ar/es/producto/salinas-grandes-y-purmamarca/" target="_blank" rel="noopener noreferrer" aria-label="Ficha y precio de Nordic para Salinas Grandes y Purmamarca">Ficha y precio de Nordic</a><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Salinas%20Grandes%2C%20Jujuy%2C%20Argentina&amp;travelmode=driving&amp;waypoints=Plaza%209%20de%20Julio%2C%20Purmamarca%2C%20Jujuy%2C%20Argentina%7CCuesta%20de%20Lip%C3%A1n%2C%20Jujuy%2C%20Argentina" target="_top" rel="noopener noreferrer" aria-label="Trazado orientativo de Salinas Grandes y Purmamarca" title="Abrir en Google Maps">Trazado orientativo</a></div>
+</article>
+  </details><details class="detail"><summary>Recogida en el hotel y contacto</summary><aside class="expanded-card" aria-label="Datos para coordinar las excursiones">
+      <p><strong>Al reservar.</strong> Preguntá si mantienen la cotización que recibiste y cuál es el importe para tu fecha. El Hotel Almería está en el centro. Nordic confirma la hora y el punto de recogida el día anterior. Si sale un micro grande, pueden citarte en un punto de encuentro a partir de las 06:00.</p>
+      <div class="actions"><a class="source-link" href="https://nordic-travel.com.ar/es/contacto/" target="_blank" rel="noopener noreferrer">Consultar con Nordic</a><a class="source-link" href="https://nordic-travel.com.ar/es/desde-salta/" target="_blank" rel="noopener noreferrer">Ver todas las salidas de Nordic</a></div>
+    </aside>
+  </details></section><section id="cafayate" class="section"><h2>Cafayate por tu cuenta</h2><details class="detail"><summary>En micro desde Salta</summary><article class="expanded-card">
+      <p class="schedule">Flecha Bus · unas 4 h por tramo hasta YPF–ACA</p>
+      <ol class="steps">
+    <li>Del Hotel Almería caminá unos 18–23 min hasta la Terminal de Salta.</li>
+    <li>Buscá un servicio a Cafayate que pare en YPF–ACA, Ruta 40, y comprobá la parada indicada en el pasaje.</li>
+    <li>Desde YPF–ACA, seguí por Güemes Norte hacia el centro hasta la Plaza 20 de Febrero. Calculá unos 8–12 min a pie.</li>
+  </ol>
+      <p class="note">Ejemplos de diciembre. Ida <strong>06:50 → 10:50</strong> o <strong>11:00 → 15:00</strong>, con pasajes publicados alrededor de <strong>$36.000–$37.000</strong>. Vuelta de YPF–ACA <strong>16:00 → 19:50</strong> por <strong>$33.500</strong> como referencia. Buscá la ida y la vuelta para tu fecha.</p>
+      <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Terminal%20de%20%C3%93mnibus%20de%20Salta%2C%20avenida%20Hip%C3%B3lito%20Yrigoyen%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" title="Abrir en Google Maps">Hotel → terminal</a><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=YPF%20Autom%C3%B3vil%20Club%20Argentino%2C%20Ruta%2040%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;destination=Plaza%2020%20de%20Febrero%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" title="Abrir en Google Maps">YPF–ACA → plaza a pie</a><a class="source-link" href="https://www.busbud.com/es-419/autobus-ciudad-de-salta-cafayate/r/6e96zx-6e35dt" target="_blank" rel="noopener noreferrer">Consultar micro de ida</a><a class="source-link" href="https://www.busbud.com/es-419/autobus-cafayate-ciudad-de-salta/r/6e35dt-6e96zx" target="_blank" rel="noopener noreferrer">Consultar micro de vuelta</a></div>
+    </article>
+  </details><p class="section-intro">En Cafayate, estos recorridos parten desde la Plaza 20 de Febrero.</p><div class="places"><article class="place">
+  <div class="place-row"><div><h3>Museo de la Vid y el Vino</h3>
+  <p class="meta">4–6 min</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=Plaza%2020%20de%20Febrero%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;destination=Museo%20de%20la%20Vid%20y%20el%20Vino%2C%20G%C3%BCemes%20Sur%20y%20Ferm%C3%ADn%20Perdiguero%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Mapa desde la plaza a Museo de la Vid y el Vino" title="Abrir en Google Maps">Ver ruta a pie</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">Güemes Sur y Fermín Perdiguero</p>
+  <ol class="steps">
+    <li>Salí de la Plaza 20 de Febrero por la esquina de Güemes.</li>
+    <li>Seguí por Güemes Sur hasta Fermín Perdiguero.</li>
+  </ol>
+  <p class="note"><strong>Mar–dom 09:00–18:00.</strong> Entrada publicada <strong>$6.000 nacionales</strong> o $10.500 general. Calculá 40–60 min.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Museo%20de%20la%20Vid%20y%20el%20Vino%2C%20G%C3%BCemes%20Sur%20y%20Ferm%C3%ADn%20Perdiguero%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;destination=Plaza%2020%20de%20Febrero%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver a la plaza desde Museo de la Vid y el Vino" title="Abrir en Google Maps">Volver a la plaza</a><a class="source-link" href="https://museodelavidyelvino.gov.ar/index.php" target="_blank" rel="noopener noreferrer">Horarios y entradas del museo</a></div></details></article>
+<article class="place">
+  <div class="place-row"><div><h3>Bodega El Tránsito</h3>
+  <p class="meta">3–5 min</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=Plaza%2020%20de%20Febrero%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;destination=Bodega%20El%20Tr%C3%A1nsito%2C%20Belgrano%20102%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Mapa desde la plaza a Bodega El Tránsito" title="Abrir en Google Maps">Ver ruta a pie</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">Belgrano 102, esquina Silverio Chavarría</p>
+  <ol class="steps">
+    <li>Desde la plaza, tomá Belgrano en dirección a Silverio Chavarría.</li>
+    <li>Buscá la bodega en esa esquina, en Belgrano 102.</li>
+  </ol>
+  <p class="note"><strong>Lun–vie 10:00–17:30 · sáb 10:00–13:00.</strong> Domingo y feriados, cerrado. Consultá degustaciones y cupos.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Bodega%20El%20Tr%C3%A1nsito%2C%20Belgrano%20102%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;destination=Plaza%2020%20de%20Febrero%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver a la plaza desde Bodega El Tránsito" title="Abrir en Google Maps">Volver a la plaza</a><a class="source-link" href="https://www.argentina.travel/enoturismo/bodega-el-transito" target="_blank" rel="noopener noreferrer">Visitas a El Tránsito</a></div></details></article>
+<article class="place">
+  <div class="place-row"><div><h3>Bodega Nanni</h3>
+  <p class="meta">4–7 min</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=Plaza%2020%20de%20Febrero%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;destination=Bodega%20Nanni%2C%20Silverio%20Chavarr%C3%ADa%20151%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Mapa desde la plaza a Bodega Nanni" title="Abrir en Google Maps">Ver ruta a pie</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">Silverio Chavarría 151</p>
+  <ol class="steps">
+    <li>Por Belgrano, caminá hasta Silverio Chavarría.</li>
+    <li>Doblá por Chavarría hacia el sur hasta la entrada del 151.</li>
+  </ol>
+  <p class="note">Bodega de vinos orgánicos. Consultá el turno de visita y la tarifa de la degustación.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Bodega%20Nanni%2C%20Silverio%20Chavarr%C3%ADa%20151%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;destination=Plaza%2020%20de%20Febrero%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver a la plaza desde Bodega Nanni" title="Abrir en Google Maps">Volver a la plaza</a><a class="source-link" href="https://www.bodegananni.com/" target="_blank" rel="noopener noreferrer">Contacto de Bodega Nanni</a></div></details></article>
+<article class="place">
+  <div class="place-row"><div><h3>Bodega Domingo Hermanos</h3>
+  <p class="meta">7–12 min</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=Plaza%2020%20de%20Febrero%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;destination=Bodega%20Domingo%20Hermanos%2C%20Nuestra%20Se%C3%B1ora%20del%20Rosario%20y%2025%20de%20Mayo%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Mapa desde la plaza a Bodega Domingo Hermanos" title="Abrir en Google Maps">Ver ruta a pie</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">Ntra. Sra. del Rosario y 25 de Mayo</p>
+  <ol class="steps">
+    <li>Desde la plaza, buscá Nuestra Señora del Rosario.</li>
+    <li>Seguí esa calle hasta 25 de Mayo y buscá el ingreso de turismo de la bodega.</li>
+  </ol>
+  <p class="note">La bodega publica <strong>todos los días de 10:00 a 17:00</strong> y recomienda consultar disponibilidad para visitar bodega y viñedos.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Bodega%20Domingo%20Hermanos%2C%20Nuestra%20Se%C3%B1ora%20del%20Rosario%20y%2025%20de%20Mayo%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;destination=Plaza%2020%20de%20Febrero%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver a la plaza desde Bodega Domingo Hermanos" title="Abrir en Google Maps">Volver a la plaza</a><a class="source-link" href="https://domingohermanos.com/index.php/turismo" target="_blank" rel="noopener noreferrer">Reservas de Domingo Hermanos</a></div></details></article>
+    </div><details class="detail"><summary>Tierra Colorada</summary><article class="expanded-card">
+      <p class="mode clay">Taxi, remís o excursión</p>
+      <p class="address">RN 68, km 10 · Finca Chimpa</p>
+      <p>Desde la Plaza 20 de Febrero, coordiná un traslado hasta la finca y arreglá la vuelta. La bodega ofrece degustaciones, maridajes y almuerzos con consulta previa.</p>
+      <div class="actions"><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=Plaza%2020%20de%20Febrero%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;destination=Bodega%20Tierra%20Colorada%2C%20RN%2068%20km%2010%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;travelmode=driving" target="_top" rel="noopener noreferrer" title="Abrir en Google Maps">Mapa desde la plaza</a><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Bodega%20Tierra%20Colorada%2C%20RN%2068%20km%2010%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;destination=Plaza%2020%20de%20Febrero%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;travelmode=driving" target="_top" rel="noopener noreferrer" title="Abrir en Google Maps">Volver a la plaza</a><a class="source-link" href="https://www.bodegatierracolorada.com.ar/contacto/" target="_blank" rel="noopener noreferrer">Contacto de Tierra Colorada</a></div>
+    </article>
+    </details><details class="detail"><summary>Quara</summary><article class="expanded-card">
+      <p class="mode clay">Taxi, remís o excursión</p>
+      <p class="address">RN 40, km 4340</p>
+      <p>Pedí el traslado desde la plaza hasta el ingreso de la bodega por Ruta 40. Consultá horario, disponibilidad y precio de la visita antes de salir.</p>
+      <div class="actions"><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=Plaza%2020%20de%20Febrero%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;destination=Bodega%20Quara%2C%20Ruta%20Nacional%2040%20km%204340%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;travelmode=driving" target="_top" rel="noopener noreferrer" title="Abrir en Google Maps">Mapa desde la plaza</a><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Bodega%20Quara%2C%20Ruta%20Nacional%2040%20km%204340%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;destination=Plaza%2020%20de%20Febrero%2C%20Cafayate%2C%20Salta%2C%20Argentina&amp;travelmode=driving" target="_top" rel="noopener noreferrer" title="Abrir en Google Maps">Volver a la plaza</a><a class="source-link" href="https://todowebsalta.com.ar/bodega-quara/" target="_blank" rel="noopener noreferrer">Datos de la bodega</a></div>
+    </article>
+  </details></section><section id="jujuy" class="section"><h2>Jujuy en micro</h2><div class="places"><article class="place">
+  <div class="place-row"><div><h3>Terminal de Ómnibus de Salta</h3>
+  <p class="meta">18–23 min</p></div><a class="button" href="https://www.google.com/maps/dir/?api=1&amp;origin=-24.788497%2C-65.4053596&amp;destination=Terminal%20de%20%C3%93mnibus%20de%20Salta%2C%20avenida%20Hip%C3%B3lito%20Yrigoyen%2C%20Salta%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Mapa desde el hotel a Terminal de Ómnibus de Salta" title="Abrir en Google Maps">Ver ruta a pie</a></div><details class="walk-details"><summary>Indicaciones y vuelta</summary><p class="address">Av. Hipólito Yrigoyen, junto al Parque San Martín</p>
+  <ol class="steps">
+    <li>Bajá por Vicente López hasta Caseros. Tomá Caseros hacia el este hasta Santa Fe y seguí al sur hasta Av. San Martín.</li>
+    <li>Tomá Av. San Martín hacia el este y seguí hasta Hipólito Yrigoyen, junto a la terminal.</li>
+    <li>Buscá el acceso indicado en el mapa y la plataforma que figure en tu pasaje.</li>
+  </ol>
+  <p class="note">Para una salida muy temprano o con valija, también podés pedir un taxi en recepción.</p>
+  <div class="actions"><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Terminal%20de%20%C3%93mnibus%20de%20Salta%2C%20avenida%20Hip%C3%B3lito%20Yrigoyen%2C%20Salta%2C%20Argentina&amp;destination=-24.788497%2C-65.4053596&amp;travelmode=walking" target="_top" rel="noopener noreferrer" aria-label="Volver al hotel desde Terminal de Ómnibus de Salta" title="Abrir en Google Maps">Volver al hotel</a><a class="source-link" href="https://www.terminalsalta.com.ar/" target="_blank" rel="noopener noreferrer">Sitio de la Terminal de Salta</a></div></details></article>
+    </div><details class="detail"><summary>Salta → San Salvador de Jujuy</summary><article class="expanded-card">
+      <p class="address">Terminal de Salta → Terminal Nueva, rutas 9 y 66</p>
+      <ol class="steps">
+    <li>Tomá el micro en la Terminal de Salta. Un ejemplo de La 20 de Junio sale 06:10 y llega 08:00.</li>
+    <li>Si vas al centro de San Salvador, conectá en colectivo urbano o taxi hasta Plaza Belgrano.</li>
+    <li>Si vas a la Quebrada, buscá en la misma terminal los servicios hacia Purmamarca o Tilcara.</li>
+  </ol>
+      <p class="note">Ejemplo publicado para el 18 de diciembre <strong>desde $16.000</strong> por tramo para esa salida. Consultá por tu fecha.</p>
+      <div class="actions"><a class="button" href="https://www.busbud.com/es-419/autobus-ciudad-de-salta-san-salvador-de-jujuy-/r/6e96zx-6e9w65" target="_blank" rel="noopener noreferrer">Horarios y precios Salta–Jujuy</a><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Nueva%20Terminal%20de%20%C3%93mnibus%20de%20San%20Salvador%20de%20Jujuy%2C%20Ruta%209%20y%20Ruta%2066%2C%20Jujuy%2C%20Argentina&amp;destination=Plaza%20Belgrano%2C%20San%20Salvador%20de%20Jujuy%2C%20Jujuy%2C%20Argentina&amp;travelmode=transit" target="_top" rel="noopener noreferrer" title="Abrir en Google Maps">Terminal Nueva → Plaza Belgrano</a></div>
+    </article>
+    </details><details class="detail"><summary>Terminal Nueva → Purmamarca</summary><article class="expanded-card">
+      <p class="address">Desde San Salvador · 1 h–1 h 15 en micro</p>
+      <ol class="steps">
+    <li>En la Terminal Nueva buscá un servicio que entre al pueblo. Verificá si tu pasaje dice Purmamarca o Cruce Purmamarca, sobre la ruta.</li>
+    <li>Al llegar al pueblo, andá a la Plaza 9 de Julio. Ahí están la iglesia, los artesanos y los puestos de comida.</li>
+    <li>Caminá hacia el Cerro de los Siete Colores. Si tenés una hora, sumá el Paseo de los Colorados, de unos 3 km.</li>
+  </ol>
+      <p class="note">Ejemplo de Evelia <strong>13:30 → 14:35</strong>. El cuadro regional de octubre publicó <strong>$10.100</strong> por tramo. Consultá el importe actual y la parada antes de subir.</p>
+      <div class="actions"><a class="button" href="https://tus.centraldepasajes.com.ar/cdp/pasajes-micro/san-salvador-de-jujuy/purmamarca" target="_blank" rel="noopener noreferrer">Horarios y pasajes a Purmamarca</a><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Plaza%209%20de%20Julio%2C%20Purmamarca%2C%20Jujuy%2C%20Argentina&amp;destination=Paseo%20de%20los%20Colorados%2C%20Purmamarca%2C%20Jujuy%2C%20Argentina&amp;travelmode=walking" target="_top" rel="noopener noreferrer" title="Abrir en Google Maps">De la plaza a Los Colorados</a><a class="source-link" href="https://purmamarca.gob.ar/atractivos-turisticos/" target="_blank" rel="noopener noreferrer">Paseo y miradores</a><a class="source-link" href="https://jujuyonline.com/2026/10/01/nuevas-tarifas-transporte-interjurisdiccional-jujuy-1-octubre-2026/" target="_blank" rel="noopener noreferrer">Tarifa regional de referencia</a></div>
+    </article>
+    </details><details class="detail"><summary>Salta → Tilcara</summary><article class="expanded-card">
+      <p class="address">Balut · aprox. 3 h 45 min desde Salta</p>
+      <ol class="steps">
+    <li>Tomá un servicio directo en la Terminal de Salta. Una salida publicada es 10:30, con llegada a las 14:15 a la Terminal de Tilcara.</li>
+    <li>Desde la terminal, caminá a la plaza Manuel Álvarez Prado y de ahí al Pucará. Calculá 20–30 min de caminata en total.</li>
+    <li>Para volver a Salta el mismo día, buscá primero una salida que permita el tiempo que querés dedicarle al pueblo.</li>
+  </ol>
+      <p class="note">Micro publicado desde <strong>$21.500</strong> por tramo como referencia. Pucará <strong>mar–dom 09:00–18:30</strong>, último ingreso 17:15. Entrada nacional publicada <strong>$6.000</strong>. Para fin de año, revisá el calendario del sitio.</p>
+      <div class="actions"><a class="button" href="https://www.busbud.com/es-419/autobus-ciudad-de-salta-tilcara/r/6e96zx-6ec3zg" target="_blank" rel="noopener noreferrer">Micro Salta–Tilcara</a><a class="button secondary" href="https://www.google.com/maps/dir/?api=1&amp;origin=Terminal%20de%20%C3%93mnibus%20de%20Tilcara%2C%20Alvear%20265%2C%20Tilcara%2C%20Jujuy%2C%20Argentina&amp;destination=Pucar%C3%A1%20de%20Tilcara%2C%20Tilcara%2C%20Jujuy%2C%20Argentina&amp;travelmode=walking&amp;waypoints=Plaza%20Manuel%20%C3%81lvarez%20Prado%2C%20Tilcara%2C%20Jujuy%2C%20Argentina" target="_top" rel="noopener noreferrer" title="Abrir en Google Maps">Terminal → plaza → Pucará</a><a class="source-link" href="https://www.busbud.com/es-419/autobus-tilcara-ciudad-de-salta/r/6ec3zg-6e96zx" target="_blank" rel="noopener noreferrer">Micros de vuelta</a><a class="source-link" href="https://tilcara.filo.uba.ar/pucar%C3%A1-de-tilcara" target="_blank" rel="noopener noreferrer">Entradas y días de cierre del Pucará</a></div>
+    </article>
+  </details></section></main><footer class="wrap footer"><details class="detail"><summary>Fuentes y sitios oficiales</summary><div class="links">
+      <a class="source-link" href="https://www.hotelalmeria.com.ar/contacto" target="_blank" rel="noopener noreferrer">Hotel Almería</a>
+      <a class="source-link" href="https://visitsalta.ar/mapas/" target="_blank" rel="noopener noreferrer">Plano oficial de Salta</a>
+      <a class="source-link" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">Mapa de calles © OpenStreetMap</a>
+      <a class="source-link" href="https://saltaciudad.travel/" target="_blank" rel="noopener noreferrer">Turismo Salta Ciudad</a>
+      <a class="source-link" href="https://nordic-travel.com.ar/es/desde-salta/" target="_blank" rel="noopener noreferrer">Nordic Travel</a>
+      <a class="source-link" href="https://museodelavidyelvino.gov.ar/rutadelvino.php" target="_blank" rel="noopener noreferrer">Ruta del Vino</a>
+      <a class="source-link" href="https://www.turismo.jujuy.gob.ar/" target="_blank" rel="noopener noreferrer">Turismo Jujuy</a>
+    </div>
+    </details><a href="#inicio">Volver arriba</a></footer></body></html>
